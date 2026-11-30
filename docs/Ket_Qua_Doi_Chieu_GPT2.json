@@ -1,0 +1,647 @@
+{
+  "gpt2_identity": {
+    "model": "openai-community/gpt2",
+    "parameters": 124439808,
+    "revision": null,
+    "weights_sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707",
+    "environment": {
+      "python": "3.13.7",
+      "torch": "2.14.1+cpu",
+      "transformers": "5.22.2",
+      "device": "cpu"
+    },
+    "dataset_sha256": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "budget_policy": "stop when decoded completion reaches 64 characters; slice last BPE token at character boundary; EOS allowed; hard cap 256 BPE tokens"
+  },
+  "gpt2_teacher_forced": {
+    "tokenizer": "GPT-2 BPE",
+    "context_bpe_tokens": 128,
+    "tokens": 36058,
+    "correct_tokens": 11385,
+    "next_token_accuracy": 0.31574130567419156,
+    "loss": 4.576838405379982,
+    "perplexity": 97.20658007111372,
+    "policy": "full validation text; nonoverlapping targets; reset context per 128 BPE tokens; first token excluded",
+    "warning": "Do not directly compare BPE accuracy/loss/PPL with custom character metrics."
+  },
+  "comparison": [
+    {
+      "model": "Custom step 900",
+      "strategy": "greedy",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.03358170046593295,
+        "rouge1": {
+          "precision": 0.029649994613229907,
+          "recall": 0.039047743922743926,
+          "f1": 0.03358170046593295
+        },
+        "rouge2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "rougeL": {
+          "precision": 0.02906175931911226,
+          "recall": 0.038278513153513154,
+          "f1": 0.03291503379926628
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.029411764705882353,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            49,
+            0,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1666,
+            1566,
+            1466,
+            1366
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1666,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 900",
+      "strategy": "sample",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.01993370989053148,
+        "rouge1": {
+          "precision": 0.01993056943056943,
+          "recall": 0.020098359973359972,
+          "f1": 0.01993370989053148
+        },
+        "rouge2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "rougeL": {
+          "precision": 0.019097236097236098,
+          "recall": 0.019329129204129204,
+          "f1": 0.019133709890531477
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.020128824476650563,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            25,
+            0,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1242,
+            1142,
+            1042,
+            942
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1242,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 900",
+      "strategy": "sample",
+      "seed": 43,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.016607602935522846,
+        "rouge1": {
+          "precision": 0.016032582613464966,
+          "recall": 0.017360764235764235,
+          "f1": 0.016607602935522846
+        },
+        "rouge2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "rougeL": {
+          "precision": 0.016032582613464966,
+          "recall": 0.017360764235764235,
+          "f1": 0.016607602935522846
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.016093635698610095,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            22,
+            0,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1367,
+            1267,
+            1167,
+            1067
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1367,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 900",
+      "strategy": "sample",
+      "seed": 44,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.024091614266127007,
+        "rouge1": {
+          "precision": 0.023439560439560442,
+          "recall": 0.024995754245754245,
+          "f1": 0.024091614266127007
+        },
+        "rouge2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "rougeL": {
+          "precision": 0.023439560439560442,
+          "recall": 0.024995754245754245,
+          "f1": 0.024091614266127007
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.023628048780487805,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            31,
+            0,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1312,
+            1212,
+            1112,
+            1012
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1312,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 4700",
+      "strategy": "greedy",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.04396197126337643,
+        "rouge1": {
+          "precision": 0.03746861025111799,
+          "recall": 0.05357221944721945,
+          "f1": 0.04396197126337643
+        },
+        "rouge2": {
+          "precision": 0.0005555555555555556,
+          "recall": 0.0007692307692307692,
+          "f1": 0.0006451612903225808
+        },
+        "rougeL": {
+          "precision": 0.036843610251117986,
+          "recall": 0.052738886113886115,
+          "f1": 0.043247685549090704
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.037178786221979225,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            68,
+            1,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1829,
+            1729,
+            1629,
+            1529
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1829,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 4700",
+      "strategy": "sample",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.10057750059351356,
+        "rouge1": {
+          "precision": 0.09297985347985348,
+          "recall": 0.11045562770562771,
+          "f1": 0.10057750059351356
+        },
+        "rouge2": {
+          "precision": 0.0007142857142857143,
+          "recall": 0.0009090909090909091,
+          "f1": 0.0008
+        },
+        "rougeL": {
+          "precision": 0.08304395604395605,
+          "recall": 0.09888195138195138,
+          "f1": 0.08993757869775183
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.09341397849462366,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            139,
+            1,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1488,
+            1388,
+            1288,
+            1188
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1488,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 4700",
+      "strategy": "sample",
+      "seed": 43,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.1037074760544026,
+        "rouge1": {
+          "precision": 0.09869602456367162,
+          "recall": 0.11036326173826173,
+          "f1": 0.1037074760544026
+        },
+        "rouge2": {
+          "precision": 0.0016666666666666666,
+          "recall": 0.0015757575757575758,
+          "f1": 0.001610305958132045
+        },
+        "rougeL": {
+          "precision": 0.08583613445378152,
+          "recall": 0.09645483682983683,
+          "f1": 0.09038946698811767
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.09776536312849161,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            140,
+            2,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1432,
+            1332,
+            1232,
+            1132
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1432,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "Custom step 4700",
+      "strategy": "sample",
+      "seed": 44,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.09826761223368566,
+        "rouge1": {
+          "precision": 0.08966349130745416,
+          "recall": 0.10968027805527805,
+          "f1": 0.09826761223368566
+        },
+        "rouge2": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "rougeL": {
+          "precision": 0.08055354732986311,
+          "recall": 0.09893718781218781,
+          "f1": 0.0884325343784465
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.09055627425614489,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            140,
+            0,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1546,
+            1446,
+            1346,
+            1246
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1546,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        }
+      }
+    },
+    {
+      "model": "GPT-2 pretrained",
+      "strategy": "greedy",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.11215738553100357,
+        "rouge1": {
+          "precision": 0.10827462952424252,
+          "recall": 0.11788028638028639,
+          "f1": 0.11215738553100357
+        },
+        "rouge2": {
+          "precision": 0.012154512154512154,
+          "recall": 0.012801087801087801,
+          "f1": 0.012421784609269815
+        },
+        "rougeL": {
+          "precision": 0.10067118253263764,
+          "recall": 0.10892840492840493,
+          "f1": 0.10395249431543382
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.10953800298062594,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            147,
+            15,
+            4,
+            0
+          ],
+          "total_ngrams": [
+            1342,
+            1243,
+            1144,
+            1045
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1342,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "short_outputs": 0
+      }
+    },
+    {
+      "model": "GPT-2 pretrained",
+      "strategy": "sample",
+      "seed": 42,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.10739673978405692,
+        "rouge1": {
+          "precision": 0.10510765623265624,
+          "recall": 0.1113234681984682,
+          "f1": 0.10739673978405692
+        },
+        "rouge2": {
+          "precision": 0.00983150183150183,
+          "recall": 0.010421911421911423,
+          "f1": 0.010088254318839028
+        },
+        "rougeL": {
+          "precision": 0.09125076312576313,
+          "recall": 0.09667536630036629,
+          "f1": 0.09320404881828477
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.1062215477996965,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            140,
+            13,
+            3,
+            0
+          ],
+          "total_ngrams": [
+            1318,
+            1218,
+            1118,
+            1018
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1318,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "short_outputs": 0
+      }
+    },
+    {
+      "model": "GPT-2 pretrained",
+      "strategy": "sample",
+      "seed": 43,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.1040074776588947,
+        "rouge1": {
+          "precision": 0.09976502092678563,
+          "recall": 0.10993073593073593,
+          "f1": 0.1040074776588947
+        },
+        "rouge2": {
+          "precision": 0.007088578088578089,
+          "recall": 0.007587412587412587,
+          "f1": 0.007289662833141094
+        },
+        "rougeL": {
+          "precision": 0.08846274966863202,
+          "recall": 0.09683649683649684,
+          "f1": 0.091956828114808
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.10352588147036759,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            138,
+            9,
+            0,
+            0
+          ],
+          "total_ngrams": [
+            1333,
+            1234,
+            1136,
+            1038
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1333,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "short_outputs": 0
+      }
+    },
+    {
+      "model": "GPT-2 pretrained",
+      "strategy": "sample",
+      "seed": 44,
+      "summary": {
+        "exact_match_raw": 0.0,
+        "exact_match_normalized": 0.0,
+        "token_f1": 0.10253619020144145,
+        "rouge1": {
+          "precision": 0.09809722119126145,
+          "recall": 0.10855044955044954,
+          "f1": 0.10253619020144145
+        },
+        "rouge2": {
+          "precision": 0.006538461538461538,
+          "recall": 0.007388888888888888,
+          "f1": 0.006907660455486543
+        },
+        "rougeL": {
+          "precision": 0.08518879628283653,
+          "recall": 0.09416633366633366,
+          "f1": 0.08895906881097673
+        },
+        "corpus_bleu": {
+          "bleu4": 0.0,
+          "bleu1": 0.09700427960057062,
+          "brevity_penalty": 1.0,
+          "matched_ngrams": [
+            136,
+            8,
+            2,
+            0
+          ],
+          "total_ngrams": [
+            1402,
+            1302,
+            1202,
+            1102
+          ],
+          "reference_words": 1238,
+          "predicted_words": 1402,
+          "smoothing": "none",
+          "weights": [
+            0.25,
+            0.25,
+            0.25,
+            0.25
+          ]
+        },
+        "short_outputs": 0
+      }
+    }
+  ],
+  "q2_count": 18,
+  "q3_pair_count": 3
+}

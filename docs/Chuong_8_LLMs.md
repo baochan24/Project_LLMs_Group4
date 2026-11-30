@@ -109,6 +109,17 @@ Q3 Extended giữ GPT-2 và dùng prompt JULIET: kèm câu “What light through
 
 Kết quả hỗ trợ ba nhận xét trong phạm vi thực nghiệm. Custom model cải thiện dự đoán token trên phần validation đã đo. Decoding thay đổi chuỗi sinh trên cùng checkpoint. GPT-2 pretrained có thể tạo câu đọc được nhưng vẫn lặp hoặc lệch prompt trong các mẫu này. Tập kết quả gồm train, validation và các prompt minh họa. Không có test split độc lập, benchmark tác vụ, instruction tuning, RLHF hay DPO trong thực nghiệm.
 
+## 8.9. Bổ sung đối chiếu sau huấn luyện và GPT-2 [TN]
+
+Các mục 8.5–8.7 và phụ lục bên dưới giữ nguyên snapshot thực nghiệm ban đầu. Lượt bổ sung được lưu riêng, không thay thế các output cũ.
+
+- Q1: huấn luyện bổ sung đã hoàn tất đến tổng step 5.000, checkpoint tốt nhất ở step 4.700. Xem thiết kế, log và kết quả trước/sau tại mục 7.7.
+- Q2: đã chạy lại đủ **18 mẫu** bằng checkpoint `checkpoints/improved/best.pt`, tại `outputs/improved/samples/q2_custom.json`.
+- Q3: đã chạy lại **ba cặp mẫu custom/GPT-2** bằng runner gốc, tại `outputs/improved/samples/q3_comparison.json`. GPT-2 không fine-tune.
+- Đánh giá định lượng bổ sung GPT-2: **100 prompt × bốn cấu hình = 400 đoạn sinh**, cùng prompt, tham chiếu và ngân sách ký tự với model nhóm; số liệu EM/F1/BLEU/ROUGE và BPE accuracy/loss/PPL được trình bày tại mục 7.8.
+
+Bước bổ sung đối chiếu này chỉ inference và ghi số liệu, không huấn luyện thêm. Không diễn giải điểm overlap bằng 0 thành giới hạn cố định của model. Các điểm theo tham chiếu viết tiếp không thay cho benchmark hỏi đáp, dịch hoặc tóm tắt.
+
 ## 8.A. Toàn bộ mã nguồn thực nghiệm và kiểm thử
 
 Các khối sau sao chép mã nguồn từ snapshot cục bộ theo từng đường dẫn. Chạy pipeline theo các module trong cấu trúc repo, vì các khối Python phụ thuộc lẫn nhau.

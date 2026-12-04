@@ -58,3 +58,7 @@ Với V=66 của dữ liệu đã tải: 421,632 tham số duy nhất. Vocabular
 - outputs/figures/loss.png: đồ thị NLL.
 - notebooks/presentation_demo.ipynb: demo gọi lại src và hình attention; cần checkpoint có sẵn.
 Mặc định dữ liệu, checkpoint và kết quả sinh không commit. Tài liệu validation ghi kết quả kiểm chứng thật; chưa có kết luận nghiên cứu Q1–Q3 hoặc slide hoàn chỉnh. Không so PPL giữa tokenizer khác nhau.
+
+### Đánh giá câu trả lời theo đáp án tham chiếu
+
+CLI riêng hỗ trợ Accuracy cho tác vụ nhãn cố định, Exact Match, Token-level F1, BLEU và ROUGE-1/2/L. Xem [định dạng đầu vào và cách chạy](docs/experiments.md#đánh-giá-câu-trả-lời-có-đáp-án-tham-chiếu).
